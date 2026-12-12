@@ -1,9 +1,15 @@
 # AI-Powered Research Assistant
 
-### Intelligent Research Analysis & Topic Discovery Using Google Gemini AI
+### Research Analysis & Topic Discovery Using Google Gemini AI
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-17-orange?logo=openjdk\&logoColor=white)" alt="Java 17" />   \<img src="[https://img.shields.io/badge/Spring_Boot-4.1.1-6DB33F?logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-4.1.1-6DB33F?logo=springboot\&logoColor=white)" alt="Spring Boot" />   \<img src="[https://img.shields.io/badge/Google-Gemini_AI-4285F4?logo=google&logoColor=white](https://img.shields.io/badge/Google-Gemini_AI-4285F4?logo=google\&logoColor=white)" alt="Google Gemini AI" />   \<img src="[https://img.shields.io/badge/API-REST-blue](https://img.shields.io/badge/API-REST-blue)" alt="REST API" />   \<img src="[https://img.shields.io/badge/HTTP-WebFlux-green](https://img.shields.io/badge/HTTP-WebFlux-green)" alt="WebFlux" />   \<img src="[https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven\&logoColor=white)" alt="Maven" /> \</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white" alt="Java 17" />
+  <img src="https://img.shields.io/badge/Spring_Boot-4.1.1-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Google_Gemini_AI-4285F4?logo=google&logoColor=white" alt="Google Gemini AI" />
+  <img src="https://img.shields.io/badge/API-REST-blue" alt="REST API" />
+  <img src="https://img.shields.io/badge/HTTP-WebFlux-green" alt="WebFlux" />
+  <img src="https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white" alt="Maven" />
+</p>
 
 ## Overview
 
